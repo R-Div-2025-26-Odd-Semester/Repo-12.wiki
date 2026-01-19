@@ -9,7 +9,8 @@ FINAL SKETCH
 ![WhatsApp Image 2026-01-04 at 9 14 06 PM](https://github.com/user-attachments/assets/b4cf07a3-e960-4f0a-8e35-1e5ec535a9bb)
 Circuit Diagram
  
-![WhatsApp Image 2026-01-19 at 12 48 06 PM](https://github.com/user-attachments/assets/ab013da3-740d-4ba6-ba5a-ae8f362032c8)
+<img width="687" height="694" alt="Screenshot 2026-01-19 131652" src="https://github.com/user-attachments/assets/bbb7f2fc-61a8-4c96-8760-efd634ca6f92" />
+
 Flow Chart
 
 <img width="354" height="532" alt="Screenshot 2026-01-19 124812" src="https://github.com/user-attachments/assets/2b301285-a8b1-45ee-b3d6-5917558f3141" />
